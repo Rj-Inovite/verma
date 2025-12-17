@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaChevronLeft, FaChevronRight, FaAward, FaShieldAlt, FaLeaf } from 'react-icons/fa';
-import './About.css';
+import './about.css';
 
 const About = () => {
   const [currentBanner, setCurrentBanner] = useState(0);

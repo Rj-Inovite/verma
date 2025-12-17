@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaClock, FaMapMarkedAlt, FaPaperPlane, FaSmileBeam } from 'react-icons/fa';
-import './Contact.css';
+import './contact.css';
 
 const Contact = () => {
   const [isSubmitted, setIsSubmitted] = useState(false);

@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom'; // For redirection to shop page
-import './Home.css';
+import './home.css';
 
 const Home = () => {
   const navigate = useNavigate();
