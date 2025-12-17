@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaHome, FaInfoCircle, FaShoppingBag, FaHeart, FaBars, FaTimes } from 'react-icons/fa';
-import './Navbar.css';
+import './navbar.css';
 
 const Navbar = () => {
   const location = useLocation();
