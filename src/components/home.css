@@ -1,0 +1,227 @@
+/* Re-use root variables from Shop.css if you have a global styles file, 
+   otherwise define them here too. */
+:root {
+  --primary-red: #d32f2f;
+  --primary-yellow: #ffeb3b;
+  --accent-yellow: #fdd835;
+  --bg-white: #ffffff;
+  --text-dark: #2d3436;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-white);
+  color: var(--text-dark);
+  overflow-x: hidden; /* Prevent horizontal scroll due to animations */
+}
+
+/* Hero Banner Section */
+.hero-banner {
+  height: 60vh;
+  background: linear-gradient(to right, var(--primary-red) 0%, var(--primary-yellow) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  z-index: 1; /* Ensure content is above any background effects */
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.hero-banner h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  font-weight: 800;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+.hero-banner p {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  font-weight: 400;
+}
+
+.shop-now-btn {
+  background-color: var(--primary-red);
+  color: white;
+  border: 2px solid white;
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.shop-now-btn:hover {
+  background-color: white;
+  color: var(--primary-red);
+  border-color: var(--primary-red);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* General Section Styling */
+.about-vermi-section,
+.scrolling-images-section,
+.shop-categories-section {
+  padding: 4rem 2rem;
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 2.5rem;
+  color: var(--primary-red);
+  margin-bottom: 2.5rem;
+  position: relative;
+}
+
+h2::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -10px;
+  width: 80px;
+  height: 4px;
+  background-color: var(--primary-yellow);
+  border-radius: 2px;
+}
+
+.section-content p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 800px;
+  margin: 0.5rem auto 1.5rem auto;
+  color: #555;
+}
+
+/* Scrolling Images Section */
+.scrolling-images-section {
+  background-color: #fcfcfc;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+}
+
+.scrolling-wrapper {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  margin-top: 3rem;
+  padding: 20px 0;
+}
+
+.scrolling-track {
+  display: flex;
+  width: max-content; /* Allows all images to be on one line */
+  animation: scroll-left 40s linear infinite;
+}
+
+.scrolling-track img {
+  width: 300px; /* Fixed width for images */
+  height: 200px; /* Fixed height for images */
+  object-fit: cover;
+  margin: 0 15px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  border: 4px solid white;
+  transition: transform 0.3s ease;
+}
+
+.scrolling-track img:hover {
+  transform: translateY(-5px) scale(1.02);
+  border-color: var(--primary-red);
+}
+
+@keyframes scroll-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); } /* Scrolls half the track width to loop seamlessly */
+}
+
+/* Shop Categories Redirect Section */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.category-card {
+  background: var(--bg-white);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.category-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+  border-color: var(--primary-red);
+}
+
+.category-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.category-card h3 {
+  font-size: 1.5rem;
+  color: var(--primary-red);
+  padding: 1rem;
+  margin: 0;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+  .hero-banner h1 {
+    font-size: 2.5rem;
+  }
+  .hero-banner p {
+    font-size: 1rem;
+  }
+  .shop-now-btn {
+    padding: 12px 30px;
+    font-size: 1rem;
+  }
+  h2 {
+    font-size: 2rem;
+  }
+  .scrolling-track img {
+    width: 250px;
+    height: 160px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-banner h1 {
+    font-size: 2rem;
+  }
+  .hero-banner p {
+    font-size: 0.9rem;
+  }
+  .about-vermi-section,
+  .scrolling-images-section,
+  .shop-categories-section {
+    padding: 2rem 1rem;
+  }
+  h2 {
+    font-size: 1.8rem;
+  }
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+}

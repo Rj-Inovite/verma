@@ -1,0 +1,143 @@
+:root {
+  --red: #d32f2f;
+  --yellow: #ffeb3b;
+  --white: #ffffff;
+}
+
+/* --- BANNER SECTION --- */
+.about-banner-slider {
+  position: relative;
+  height: 90vh; /* Increased height for impact */
+  width: 100%;
+  overflow: hidden;
+  background: #000;
+}
+
+.banner-slide {
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover; /* This makes images cover full width */
+  filter: contrast(1.1) brightness(1.05); /* Enhances image dullness */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-vibrant-overlay {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.2) 100%);
+  display: flex;
+  align-items: center;
+  padding-left: 10%;
+}
+
+.banner-text-box {
+  max-width: 600px;
+  text-align: left;
+}
+
+.brand-badge {
+  background: var(--red);
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.banner-text-box h1 {
+  font-size: 5rem;
+  color: var(--white);
+  margin: 15px 0;
+  line-height: 1;
+}
+
+.banner-text-box .highlight {
+  color: var(--yellow);
+}
+
+.banner-text-box p {
+  color: #eee;
+  font-size: 1.4rem;
+  font-weight: 300;
+}
+
+/* Nav Buttons Styling */
+.banner-nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10;
+  transition: 0.4s;
+}
+
+.banner-nav-btn:hover {
+  background: var(--red);
+  color: white;
+  border-color: var(--red);
+}
+
+.prev { left: 30px; }
+.next { right: 30px; }
+
+/* --- PHILOSOPHY SECTION --- */
+.philosophy-modern { padding: 100px 10%; background: #fff; }
+.phi-flex { display: flex; align-items: center; gap: 60px; }
+.phi-left { flex: 1.2; }
+.phi-left h2 { font-size: 3rem; color: var(--red); }
+
+.phi-nav-tabs { margin-top: 30px; display: flex; gap: 15px; }
+.phi-nav-tabs button {
+  padding: 12px 30px;
+  border: 2px solid #eee;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.phi-nav-tabs button.active {
+  background: var(--red);
+  color: white;
+  border-color: var(--red);
+}
+
+.phi-right { flex: 1; border-radius: 20px; overflow: hidden; box-shadow: 0 30px 60px rgba(0,0,0,0.1); }
+.phi-right img { width: 100%; height: 500px; object-fit: cover; }
+
+/* --- QUALITY GRID --- */
+.quality-assurance { padding: 80px 10%; background: #fffdf0; text-align: center; }
+.red-line { width: 100px; height: 4px; background: var(--red); margin: 10px auto 40px; }
+.quality-grid { display: flex; gap: 30px; }
+.q-card {
+  flex: 1;
+  background: white;
+  padding: 50px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+}
+.q-icon { font-size: 4rem; color: var(--red); margin-bottom: 20px; }
+
+/* --- CUSTOMER CIRCLES --- */
+.bubble-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 25px; margin-top: 50px; }
+.circle-avatar { width: 100px; height: 100px; border-radius: 50%; overflow: hidden; border: 4px solid var(--yellow); }
+.circle-avatar img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Responsive Fixes */
+@media (max-width: 768px) {
+  .phi-flex, .quality-grid { flex-direction: column; }
+  .banner-text-box h1 { font-size: 3rem; }
+  .about-banner-slider { height: 60vh; }
+}
